@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Copy of ResuMate AI",
+  "description": "An AI-powered resume optimization tool that analyzes your resume against a job description, provides a match score, and generates a tailored version using Gemini models.",
+  "requestFramePermissions": []
+}
